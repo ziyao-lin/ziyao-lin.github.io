@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ziyao-lin.github.io/sitemap.xml
