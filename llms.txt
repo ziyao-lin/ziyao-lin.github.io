@@ -9,6 +9,7 @@
 - [ORCID](https://orcid.org/0009-0008-4628-2206)
 - [OpenReview](https://openreview.net/profile?id=~Ziyao_Lin4)
 - [GitHub](https://github.com/ziyao-lin)
+- [LinkedIn](https://www.linkedin.com/in/ziyaolin/)
 
 ## Research
 - [KU-GAD project page](https://ziyao-lin.github.io/en/research/ku-gad/): Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination (arXiv preprint, 2026; accepted at ICLR 2027).
