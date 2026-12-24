@@ -1,0 +1,23 @@
+# Ziyao Lin (林子垚)
+
+> Personal academic and engineering website of Ziyao Lin, a master's student at Huazhong University of Science and Technology (HUST), focusing on graph machine learning, graph anomaly detection and cross-graph generalization.
+
+## Identity
+- [English homepage](https://ziyao-lin.github.io/en/)
+- [中文主页](https://ziyao-lin.github.io/)
+- [Academic profile and education](https://ziyao-lin.github.io/en/about/)
+- [ORCID](https://orcid.org/0009-0008-4628-2206)
+- [OpenReview](https://openreview.net/profile?id=~Ziyao_Lin4)
+- [GitHub](https://github.com/ziyao-lin)
+
+## Research
+- [KU-GAD project page](https://ziyao-lin.github.io/en/research/ku-gad/): Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination (arXiv preprint, 2026; accepted at ICLR 2027).
+- [Paper](https://arxiv.org/abs/2612.36355): Ziyao Lin, Gaichao Li, Jinsong Chen and Kun He; DOI 10.48550/arXiv.2612.36355.
+- [Official implementation](https://github.com/ziyao-lin/KU-GAD)
+- [Reproduction guide](https://github.com/ziyao-lin/KU-GAD/blob/main/docs/reproduction.md)
+- [Citation metadata](https://github.com/ziyao-lin/KU-GAD/blob/main/CITATION.cff)
+
+## Other public pages
+- [Research](https://ziyao-lin.github.io/en/research/)
+- [Engineering portfolio](https://ziyao-lin.github.io/en/engineering/)
+- [Sitemap](https://ziyao-lin.github.io/sitemap.xml)
