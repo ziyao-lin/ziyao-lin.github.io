@@ -18,6 +18,9 @@
 - [Reproduction guide](https://github.com/ziyao-lin/KU-GAD/blob/main/docs/reproduction.md)
 - [Citation metadata](https://github.com/ziyao-lin/KU-GAD/blob/main/CITATION.cff)
 
+## Engineering
+- [Liar Dice Playground](https://ziyao-lin.github.io/Liar-Dice/): playable two-player imperfect-information game with policy replay and real agent evaluations; originally co-developed with Gracivio. [MIT-licensed source](https://github.com/ziyao-lin/Liar-Dice).
+
 ## Other public pages
 - [Research](https://ziyao-lin.github.io/en/research/)
 - [Engineering portfolio](https://ziyao-lin.github.io/en/engineering/)
