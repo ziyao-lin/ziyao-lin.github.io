@@ -13,4 +13,4 @@ The static pages include language alternates, canonical URLs, a shared author id
 
 ## Portfolio updates
 
-The bilingual homepage and engineering collections link to the verified [Liar Dice Playground](https://ziyao-lin.github.io/Liar-Dice/) using its original project icon. Preserve this entry and the `llms.txt` link when regenerating from the design preview.
+The bilingual homepage and engineering collections link to the verified [Liar Dice Playground](https://liardice.senyao.org/) using its original project icon. Preserve this entry and the `llms.txt` link when regenerating from the design preview.
