@@ -36,7 +36,7 @@
   const N=156;
   const phi=Math.PI*(3-Math.sqrt(5));
   const forms=[[],[],[],[]];
-  const variants={paper:[],delay:[],gpu:[],smart:[],emo:[]};
+  const variants={paper:[],delay:[],gpu:[],smart:[],emo:[],liar:[]};
   const variantKeys=Object.keys(variants);
   const details=[];
   for(let i=0;i<N;i++){
@@ -62,6 +62,11 @@
     variants.smart.push([(panel?0.54:-0.57)+(cell%6-2.5)*.145,(Math.floor(cell/6)-6)*.12,(panel?-.08:.08)+.065*Math.sin(cell)]);
     const flow=i%3,point=Math.floor(i/3),theta=point*phi,flowr=.12+.55*Math.sqrt((point+.5)/52);
     variants.emo.push([(flow-1)*.77,Math.cos(theta)*flowr,Math.sin(theta)*flowr*.67]);
+    // Two compact dice shells; the geometry is built once like the other project forms.
+    const die=i<78?-1:1,di=i%78,face=Math.floor(di/13),p=di%13;
+    const du=(p%4-1.5)*.22,dv=(Math.floor(p/4)-1.5)*.22,dh=.40;
+    const xyz=[[dh,du,dv],[-dh,du,dv],[du,dh,dv],[du,-dh,dv],[du,dv,dh],[du,dv,-dh]][face];
+    variants.liar.push([die*.57+xyz[0],xyz[1]+die*.06,xyz[2]]);
     details.push({radius:.83+rand()*1.05,kind:i%13===0?2:i%5===0?1:0,twinkle:rand()});
   }
   const edgesFor=(pts,maxDistance)=>{
@@ -73,7 +78,7 @@
     return edges;
   };
   const baseEdges=forms.map((f,i)=>edgesFor(f,[.57,.58,.49,.48][i]));
-  const alternateEdges={paper:edgesFor(variants.paper,.4),delay:edgesFor(variants.delay,.38),gpu:edgesFor(variants.gpu,.43),smart:edgesFor(variants.smart,.31),emo:edgesFor(variants.emo,.36)};
+  const alternateEdges={paper:edgesFor(variants.paper,.4),delay:edgesFor(variants.delay,.38),gpu:edgesFor(variants.gpu,.43),smart:edgesFor(variants.smart,.31),emo:edgesFor(variants.emo,.36),liar:edgesFor(variants.liar,.34)};
   const stars=Array.from({length:175},()=>[rand(),rand(),rand()]);
   const sky=document.createElement('canvas'),skyCtx=sky.getContext('2d');
   const pos=Array.from({length:N},(_,i)=>({x:0,y:0,z:0,f:1,i,...details[i]}));

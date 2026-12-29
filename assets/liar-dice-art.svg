@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+<defs>
+  <radialGradient id="wash"><stop stop-color="#1a3b55" stop-opacity=".82"/><stop offset="1" stop-color="#080e17" stop-opacity="0"/></radialGradient>
+  <radialGradient id="halo"><stop stop-color="#61bbef" stop-opacity=".28"/><stop offset="1" stop-color="#61bbef" stop-opacity="0"/></radialGradient>
+  <linearGradient id="top" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#37637c"/><stop offset="1" stop-color="#142d40"/></linearGradient>
+  <linearGradient id="left" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#23465e"/><stop offset="1" stop-color="#0c1d2c"/></linearGradient>
+  <linearGradient id="right" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#193c52"/><stop offset="1" stop-color="#0a1824"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#a9e2ff" stop-opacity=".08"/><stop offset=".5" stop-color="#a9e2ff" stop-opacity=".65"/><stop offset="1" stop-color="#a9e2ff" stop-opacity=".08"/></linearGradient>
+  <g id="one"><circle cx="50" cy="50" r="8"/></g>
+  <g id="two"><circle cx="25" cy="25" r="7.5"/><circle cx="75" cy="75" r="7.5"/></g>
+  <g id="three"><circle cx="25" cy="25" r="7.5"/><circle cx="50" cy="50" r="7.5"/><circle cx="75" cy="75" r="7.5"/></g>
+  <g id="four"><circle cx="25" cy="25" r="7.5"/><circle cx="75" cy="25" r="7.5"/><circle cx="25" cy="75" r="7.5"/><circle cx="75" cy="75" r="7.5"/></g>
+</defs>
+<ellipse cx="319" cy="201" rx="309" ry="193" fill="url(#wash)"/>
+<ellipse cx="318" cy="271" rx="276" ry="85" fill="url(#halo)"/>
+<g stroke="#78afd1" stroke-opacity=".16" stroke-width="1.1">
+  <ellipse cx="319" cy="267" rx="252" ry="91"/>
+  <ellipse cx="319" cy="267" rx="203" ry="73" stroke-dasharray="3 7"/>
+  <path d="M90 267h458M319 177v182" stroke-dasharray="3 8"/>
+</g>
+<path d="M150 260C230 321 405 316 489 267" stroke="url(#edge)" stroke-width="1.5" stroke-dasharray="5 7"/>
+<g transform="translate(102 78) scale(1.23)" stroke="#82b6d4" stroke-width="1.55" stroke-linejoin="round">
+  <path d="M0 42L78 0 156 42 78 84Z" fill="url(#top)" fill-opacity=".50" stroke-opacity=".66"/>
+  <path d="M0 42L78 84V171L0 129Z" fill="url(#left)" fill-opacity=".50" stroke-opacity=".66"/>
+  <path d="M78 84L156 42V129L78 171Z" fill="url(#right)" fill-opacity=".50" stroke-opacity=".66"/>
+  <path d="M78 0v87M0 129l78-42 78 42" stroke-opacity=".21" stroke-dasharray="3 6"/>
+  <g fill="#9ed1eb" opacity=".48" stroke="none">
+    <use href="#four" transform="matrix(.78 -.42 .78 .42 0 42)"/>
+    <use href="#two" transform="matrix(.78 .42 0 .87 0 42)"/>
+    <use href="#one" transform="matrix(.78 -.42 0 .87 78 84)"/>
+  </g>
+</g>
+<g transform="translate(323 128) scale(1.23)" stroke="#9acfe8" stroke-width="1.7" stroke-linejoin="round">
+  <path d="M0 42L78 0 156 42 78 84Z" fill="url(#top)"/>
+  <path d="M0 42L78 84V171L0 129Z" fill="url(#left)"/>
+  <path d="M78 84L156 42V129L78 171Z" fill="url(#right)"/>
+  <g fill="#d0edfa" stroke="#6ea9c9" stroke-width=".9">
+    <use href="#one" transform="matrix(.78 -.42 .78 .42 0 42)"/>
+    <use href="#three" transform="matrix(.78 .42 0 .87 0 42)"/>
+    <use href="#four" transform="matrix(.78 -.42 0 .87 78 84)"/>
+  </g>
+  <path d="M0 42L78 84 156 42M78 84v87" stroke="#bde5f8" stroke-opacity=".72" stroke-width="1.3"/>
+</g>
+<g fill="#a3dafa"><circle cx="79" cy="248" r="2.4" opacity=".5"/><circle cx="305" cy="328" r="2.5" opacity=".8"/><circle cx="543" cy="255" r="2" opacity=".5"/></g>
+</svg>
