@@ -12,14 +12,18 @@
 - [LinkedIn](https://www.linkedin.com/in/ziyaolin/)
 
 ## Research
-- [KU-GAD project page](https://ziyao-lin.github.io/en/research/ku-gad/): Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination (arXiv preprint, 2026; accepted at ICLR 2027).
+- [KU-GAD README](https://github.com/ziyao-lin/KU-GAD/blob/main/README.md): Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination (arXiv preprint, 2026; accepted at ICLR 2027).
 - [Paper](https://arxiv.org/abs/2612.36355): Ziyao Lin, Gaichao Li, Jinsong Chen and Kun He; DOI 10.48550/arXiv.2612.36355.
 - [Official implementation](https://github.com/ziyao-lin/KU-GAD)
 - [Reproduction guide](https://github.com/ziyao-lin/KU-GAD/blob/main/docs/reproduction.md)
 - [Citation metadata](https://github.com/ziyao-lin/KU-GAD/blob/main/CITATION.cff)
 
 ## Engineering
-- [Liar Dice Playground](https://liardice.senyao.org/): playable two-player imperfect-information game with policy replay and real agent evaluations; originally co-developed with Gracivio. [MIT-licensed source](https://github.com/ziyao-lin/Liar-Dice).
+- [Liar Dice Playground](https://github.com/ziyao-lin/Liar-Dice/blob/main/README.md): playable two-player imperfect-information game with policy replay and real agent evaluations; originally co-developed with Gracivio. [Play online](https://liardice.senyao.org/).
+- [Smart Screen](https://github.com/ziyao-lin/Smart-Screen/blob/main/README.md): RISC-V and Bluetooth Low Energy smart display.
+- [EmoProbe](https://github.com/pxxxl/Emoprobe/blob/main/README.md): team project on sentiment analysis and visualization.
+- [Delay Monitor](https://github.com/ziyao-lin/delay-monitor/blob/main/README.md): local network latency diagnostics.
+- [GPU Resource Observatory](https://ziyao-lin.github.io/en/engineering/gpu-observatory/): interactive synthetic-data demonstration.
 
 ## Other public pages
 - [Research](https://ziyao-lin.github.io/en/research/)
